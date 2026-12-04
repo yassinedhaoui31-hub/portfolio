@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Yassine Dhaoui</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="contact.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="comptence.html">Skills</a>
+            <a href="realisation.html">Projects</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-card">
+            <div class="contact-info">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>Let’s talk about your project.</h1>
+                <p class="intro">
+                    Have a question or an idea? Send me a message using the form.
+                </p>
+
+                <div class="info-item">
+                    <span class="info-icon"><i class="fa-regular fa-envelope"></i></span>
+                    <div>
+                        <h2>Email</h2>
+                        <p>Use the form to get in touch</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <div>
+                        <h2>Location</h2>
+                        <p>Mahdia, Tunisia</p>
+                    </div>
+                </div>
+
+                <div class="social-links" aria-label="Social links">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <form id="contact-form" novalidate>
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text"
+                           placeholder="e.g. mohamed salmi" required minlength="2">
+                    <small class="error" id="name-error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email"
+                           placeholder="you@example.com" required>
+                    <small class="error" id="email-error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="subject" type="text"
+                           placeholder="What is your message about?" required>
+                    <small class="error" id="subject-error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5"
+                              placeholder="Write your message..." required minlength="10"></textarea>
+                    <small class="error" id="message-error"></small>
+                </div>
+
+                <button type="submit">
+                    Send message <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p id="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Yassine Dhaoui</p>
+    </footer>
+</body>
+</html>

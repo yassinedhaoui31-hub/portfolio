@@ -1,0 +1,254 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+    font-family: 'poppins',sans-serif;
+    font-weight: 700;
+}
+.skills-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.subtitle {
+    color: var(--blue);
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.skills-header h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.skills-header h1 span {
+    color: var(--blue);
+}
+
+.skills-header p {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+.skills-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.skill-category {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #ffffff12;
+}
+
+.category-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.category-title i {
+    width: 45px;
+    height: 45px;
+    background: white;
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.category-title h2 {
+    font-size: 21px;
+    color: white;
+}
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tech-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid white;
+    transition: .35s;
+}
+
+.tech-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--blue);
+    box-shadow: 0 10px 30px white;
+}
+
+.tech-card i {
+    font-size: 42px;
+    margin-bottom: 15px;
+    
+}
+
+.tech-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.tech-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* ICON COLORS */
+
+.html { color: #e34f26; }
+.css { color: #1572b6; }
+.js { color: #f7df1e; }
+.python { color: #3776ab; }
+.c { color: #659ad2; }
+.sql { color: #00aaff; }
+.github { color: rgb(72, 70, 70); }
+.vscode { color: #007acc; }
+.linux { color: #fcc624; }
+
+.skills-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    color: var(--white);
+    text-align: center;
+}
+
+.skills-footer i {
+    color: var(--blue);
+    font-size: 25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 650px) {
+
+    .skills-header h1 {
+        font-size: 30px;
+    }
+
+    .skill-category {
+        padding: 20px;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-title h2 {
+        font-size: 17px;
+    }
+}
+
+@media(max-width: 380px) {
+    .technology-grid {
+        grid-template-columns: 1fr;
+    }
+}
+body{
+    background-color:rgb(3, 3, 27);
+}
+
+.fc{
+    justify-content: center;
+    position: relative;
+    left: 30%;
+}
+legend{
+    text-transform: capitalize;
+    color: white;
+    font-family: 'poppins',sans-serif;
+    font-weight: 700;
+    text-shadow: rgb(217, 103, 237) 1px 1px 2px;
+}
+label{
+    text-transform: capitalize;
+    color: white;
+    font-family: 'poppins',sans-serif;
+    font-weight: 700;
+    width: 200px;
+    display: inline-block;
+    margin: 0px 0px 5px 0px;
+    
+    
+}
+input
+{
+    display: flex;
+    border: 2px white solid;
+    color: white;
+    background-color: rgb(47, 46, 46);
+    padding: 8px;
+    margin: 10px;
+    border-radius: 5px;
+
+}
+.c{
+ width: 500px;
+    
+}
+input:hover{
+    box-shadow: 0 5px 10px white;
+}
+textarea{
+    margin: 15px;
+}
+.con{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header {
+    border-bottom: 1px solid ;
+}
+
+nav {
+    width: min(1100px, calc(100% - 40px));
+    min-height: 74px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+nav a {
+    padding: 9px 14px;
+    border-radius: 8px;
+    color: rgb(153, 149, 149);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 160ms ease, background 160ms ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #8ba7ff;
+    background: #1a2030;
+}
